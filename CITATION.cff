@@ -13,6 +13,8 @@ preferred-citation:
   authors:
     - family-names: "Cao"
       given-names: "Shurui"
-  collection-title: "IEEE International Conference on Parallel and Distributed Systems (ICPADS)"
+  collection-title: "2026 IEEE 32nd International Conference on Parallel and Distributed Systems (ICPADS)"
   year: 2026
-  notes: "Accepted as a full paper."
+  start: 917
+  end: 924
+  doi: "10.1109/ICPADS70961.2026.00120"

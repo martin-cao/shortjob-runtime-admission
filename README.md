@@ -1,6 +1,6 @@
 # Admit or Avoid: Characterizing Runtime Optimization Decisions for Short-Lived GPU Jobs
 
-This repository provides the experiment, analysis, plotting, and verification code for the IEEE ICPADS 2026 paper. The study examines worker-local runtime optimization admission on single-machine, single-GPU configurations.
+This repository provides the experiment, analysis, plotting, and verification code for the [IEEE ICPADS 2026 paper](https://doi.org/10.1109/ICPADS70961.2026.00120). The study examines worker-local runtime optimization admission on single-machine, single-GPU configurations.
 
 ## Code and experimental data
 
@@ -50,4 +50,18 @@ See the [reproduction guide](REPRODUCIBILITY.md), [supplemental protocol](SUPPLE
 
 ## Citation and license
 
-The associated paper is *Admit or Avoid: Characterizing Runtime Optimization Decisions for Short-Lived GPU Jobs*. Machine-readable citation metadata is provided in [CITATION.cff](CITATION.cff). Code is distributed under the [MIT License](LICENSE).
+If you use this work, please cite the paper.
+
+```bibtex
+@INPROCEEDINGS{11842828,
+  author={Cao, Shurui},
+  booktitle={2026 IEEE 32nd International Conference on Parallel and Distributed Systems (ICPADS)},
+  title={Admit or Avoid: Characterizing Runtime Optimization Decisions for Short-Lived {GPU} Jobs},
+  year={2026},
+  pages={917--924},
+  keywords={Modeling;Timing;Optimization;Costing;Measurement;Training;Graphics processing units;Printing;Runtime;Shape;GPU runtime optimization;short-lived GPU jobs;CUDA Graphs;PyTorch compilation;worker-local optimization admission},
+  doi={10.1109/ICPADS70961.2026.00120}
+}
+```
+
+Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff). Code is distributed under the [MIT License](LICENSE).
